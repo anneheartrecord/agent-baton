@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="440" viewBox="0 0 1100 440" role="img" aria-label="baton sits between whatever calls it and the agent CLIs it drives">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a0f1f"/>
+      <stop offset="0.55" stop-color="#111a33"/>
+      <stop offset="1" stop-color="#1b1535"/>
+    </linearGradient>
+    <linearGradient id="stick" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffb347"/>
+      <stop offset="1" stop-color="#ff6b35"/>
+    </linearGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#ffffff" fill-opacity="0.05"/>
+    </pattern>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#8b93b8"/>
+    </marker>
+    <marker id="arr-o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#ff9f43"/>
+    </marker>
+  </defs>
+  <rect width="1100" height="440" rx="14" fill="url(#bg)" stroke="#2a3150"/>
+  <rect width="1100" height="440" rx="14" fill="url(#dots)"/>
+  <text x="40" y="56" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#6f7899" font-weight="600" letter-spacing="2">CALL IT FROM</text>
+  <text x="1060" y="56" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#6f7899" font-weight="600" text-anchor="end" letter-spacing="2">HAND THE TASK TO</text>
+  <path d="M330 128 C 380 128, 380 242, 428 242" stroke="#8b93b8" stroke-opacity="0.55" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+  <rect x="40" y="78" width="290" height="100" rx="16" fill="#ffffff" fill-opacity="0.04" stroke="#3a4268" stroke-width="1.5"/>
+  <text x="62" y="116" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#f5f7ff" font-weight="600">a terminal or cron job</text>
+  <text x="62" y="144" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#ffd28a">baton run · baton fanout</text>
+  <path d="M330 246 C 380 246, 380 242, 428 242" stroke="#8b93b8" stroke-opacity="0.55" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+  <rect x="40" y="196" width="290" height="100" rx="16" fill="#ffffff" fill-opacity="0.04" stroke="#3a4268" stroke-width="1.5"/>
+  <text x="62" y="234" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#f5f7ff" font-weight="600">Claude Code</text>
+  <text x="62" y="262" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#ffd28a">skill · /baton:ask · /baton:council</text>
+  <path d="M330 364 C 380 364, 380 242, 428 242" stroke="#8b93b8" stroke-opacity="0.55" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+  <rect x="40" y="314" width="290" height="100" rx="16" fill="#ffffff" fill-opacity="0.04" stroke="#3a4268" stroke-width="1.5"/>
+  <text x="62" y="352" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#f5f7ff" font-weight="600">any MCP client</text>
+  <text x="62" y="380" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#ffd28a">baton mcp</text>
+  <text x="62" y="402" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#8b93b8">Claude Code · Codex · agy</text>
+  <rect x="430" y="98" width="240" height="288" rx="22" fill="#ff9f43" fill-opacity="0.08" stroke="#ff9f43" stroke-width="2"/>
+  <g transform="translate(450 156) rotate(-18) scale(0.5)"><rect width="150" height="34" rx="17" fill="url(#stick)"/><rect x="18" width="10" height="34" fill="#fff" fill-opacity="0.18"/><rect x="122" width="10" height="34" fill="#000" fill-opacity="0.12"/></g>
+  <text x="536" y="160" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="36" fill="#f5f7ff" font-weight="700">baton</text>
+  <circle cx="462" cy="209" r="3.5" fill="#ff9f43"/>
+  <text x="476" y="214" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#c7cde6">fallback chains</text>
+  <circle cx="462" cy="242" r="3.5" fill="#ff9f43"/>
+  <text x="476" y="247" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#c7cde6">parallel fan-out</text>
+  <circle cx="462" cy="275" r="3.5" fill="#ff9f43"/>
+  <text x="476" y="280" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#c7cde6">read · edit · yolo</text>
+  <circle cx="462" cy="308" r="3.5" fill="#ff9f43"/>
+  <text x="476" y="313" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#c7cde6">nesting guard</text>
+  <circle cx="462" cy="341" r="3.5" fill="#ff9f43"/>
+  <text x="476" y="346" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#c7cde6">zero dependencies</text>
+  <path d="M672 242 C 722 242, 722 98, 766 98" stroke="#d97757" stroke-opacity="0.6" stroke-width="2" fill="none"/>
+  <rect x="770" y="76" width="290" height="44" rx="22" fill="#d97757" fill-opacity="0.14" stroke="#d97757" stroke-width="2"/>
+  <text x="915" y="105" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19" fill="#f2b8a0" font-weight="600" text-anchor="middle">claude</text>
+  <path d="M672 242 C 722 242, 722 154, 766 154" stroke="#10a37f" stroke-opacity="0.6" stroke-width="2" fill="none"/>
+  <rect x="770" y="132" width="290" height="44" rx="22" fill="#10a37f" fill-opacity="0.14" stroke="#10a37f" stroke-width="2"/>
+  <text x="915" y="161" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19" fill="#7fe0c3" font-weight="600" text-anchor="middle">codex</text>
+  <path d="M672 242 C 722 242, 722 210, 766 210" stroke="#4285f4" stroke-opacity="0.6" stroke-width="2" fill="none"/>
+  <rect x="770" y="188" width="290" height="44" rx="22" fill="#4285f4" fill-opacity="0.14" stroke="#4285f4" stroke-width="2"/>
+  <text x="915" y="217" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19" fill="#a9c7ff" font-weight="600" text-anchor="middle">agy</text>
+  <path d="M672 242 C 722 242, 722 266, 766 266" stroke="#c9ccd6" stroke-opacity="0.6" stroke-width="2" fill="none"/>
+  <rect x="770" y="244" width="290" height="44" rx="22" fill="#c9ccd6" fill-opacity="0.14" stroke="#c9ccd6" stroke-width="2"/>
+  <text x="915" y="273" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19" fill="#e5e7eb" font-weight="600" text-anchor="middle">grok</text>
+  <path d="M672 242 C 722 242, 722 322, 766 322" stroke="#8b5cf6" stroke-opacity="0.6" stroke-width="2" fill="none"/>
+  <rect x="770" y="300" width="290" height="44" rx="22" fill="#8b5cf6" fill-opacity="0.14" stroke="#8b5cf6" stroke-width="2"/>
+  <text x="915" y="329" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19" fill="#c9b5ff" font-weight="600" text-anchor="middle">kimi</text>
+  <path d="M672 242 C 722 242, 722 378, 766 378" stroke="#8b93b8" stroke-opacity="0.6" stroke-width="2" fill="none"/>
+  <rect x="770" y="356" width="290" height="44" rx="22" fill="#8b93b8" fill-opacity="0" stroke="#8b93b8" stroke-width="2" stroke-dasharray="5 6"/>
+  <text x="915" y="385" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19" fill="#8b93b8" font-weight="600" text-anchor="middle">your CLI</text>
+</svg>

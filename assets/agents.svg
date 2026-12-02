@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="452" viewBox="0 0 1100 452" role="img" aria-label="supported agents: claude, codex, agy, grok, kimi and any CLI">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a0f1f"/>
+      <stop offset="0.55" stop-color="#111a33"/>
+      <stop offset="1" stop-color="#1b1535"/>
+    </linearGradient>
+    <linearGradient id="stick" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffb347"/>
+      <stop offset="1" stop-color="#ff6b35"/>
+    </linearGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#ffffff" fill-opacity="0.05"/>
+    </pattern>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#8b93b8"/>
+    </marker>
+    <marker id="arr-o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#ff9f43"/>
+    </marker>
+  </defs>
+  <rect width="1100" height="452" rx="14" fill="url(#bg)" stroke="#2a3150"/>
+  <rect width="1100" height="452" rx="14" fill="url(#dots)"/>
+  <text x="40" y="52" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" fill="#f5f7ff" font-weight="600">Five agent CLIs built in, plus any CLI you configure</text>
+  <rect x="40" y="82" width="326" height="160" rx="18" fill="#d97757" fill-opacity="0.07" stroke="#d97757" stroke-opacity="0.8" stroke-width="2"/>
+  <text x="64" y="126" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="27" fill="#f2b8a0" font-weight="700">claude</text>
+  <text x="64" y="154" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#c7cde6">Claude Code 2.1.334</text>
+  <text x="64" y="180" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8b93b8">claude -p</text>
+  <rect x="62" y="196" width="174" height="30" rx="15" fill="#10a37f" fill-opacity="0.16" stroke="#10a37f" stroke-opacity="0.7"/>
+  <text x="74" y="216" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#7fe0c3" font-weight="600">✓ tested end to end</text>
+  <rect x="387" y="82" width="326" height="160" rx="18" fill="#10a37f" fill-opacity="0.07" stroke="#10a37f" stroke-opacity="0.8" stroke-width="2"/>
+  <text x="411" y="126" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="27" fill="#7fe0c3" font-weight="700">codex</text>
+  <text x="411" y="154" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#c7cde6">Codex CLI 0.163.0</text>
+  <text x="411" y="180" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8b93b8">codex exec</text>
+  <rect x="409" y="196" width="174" height="30" rx="15" fill="#10a37f" fill-opacity="0.16" stroke="#10a37f" stroke-opacity="0.7"/>
+  <text x="421" y="216" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#7fe0c3" font-weight="600">✓ tested end to end</text>
+  <rect x="734" y="82" width="326" height="160" rx="18" fill="#4285f4" fill-opacity="0.07" stroke="#4285f4" stroke-opacity="0.8" stroke-width="2"/>
+  <text x="758" y="126" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="27" fill="#a9c7ff" font-weight="700">agy</text>
+  <text x="758" y="154" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#c7cde6">Antigravity CLI 1.5.22</text>
+  <text x="758" y="180" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8b93b8">agy -p</text>
+  <rect x="756" y="196" width="174" height="30" rx="15" fill="#10a37f" fill-opacity="0.16" stroke="#10a37f" stroke-opacity="0.7"/>
+  <text x="768" y="216" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#7fe0c3" font-weight="600">✓ tested end to end</text>
+  <rect x="40" y="262" width="326" height="160" rx="18" fill="#c9ccd6" fill-opacity="0.07" stroke="#c9ccd6" stroke-opacity="0.8" stroke-width="2"/>
+  <text x="64" y="306" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="27" fill="#e5e7eb" font-weight="700">grok</text>
+  <text x="64" y="334" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#c7cde6">Grok Build 1.0.4</text>
+  <text x="64" y="360" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8b93b8">grok -p</text>
+  <rect x="62" y="376" width="284" height="30" rx="15" fill="#e0a43a" fill-opacity="0.16" stroke="#e0a43a" stroke-opacity="0.7"/>
+  <text x="74" y="396" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#ffd28a" font-weight="600">◐ flags + sign-in banner verified</text>
+  <rect x="387" y="262" width="326" height="160" rx="18" fill="#8b5cf6" fill-opacity="0.07" stroke="#8b5cf6" stroke-opacity="0.8" stroke-width="2"/>
+  <text x="411" y="306" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="27" fill="#c9b5ff" font-weight="700">kimi</text>
+  <text x="411" y="334" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#c7cde6">Kimi Code 0.26.0</text>
+  <text x="411" y="360" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8b93b8">kimi -p · no permission flags</text>
+  <rect x="409" y="376" width="261" height="30" rx="15" fill="#e0a43a" fill-opacity="0.16" stroke="#e0a43a" stroke-opacity="0.7"/>
+  <text x="421" y="396" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#ffd28a" font-weight="600">◐ flags + auth banner verified</text>
+  <rect x="734" y="262" width="326" height="160" rx="18" fill="#8b93b8" fill-opacity="0" stroke="#8b93b8" stroke-opacity="0.8" stroke-width="2" stroke-dasharray="6 6"/>
+  <text x="758" y="306" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="27" fill="#c7cde6" font-weight="700">your CLI</text>
+  <text x="758" y="334" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#c7cde6">any command line agent</text>
+  <text x="758" y="360" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8b93b8">["opencode", "run", "{prompt}"]</text>
+  <rect x="756" y="376" width="261" height="30" rx="15" fill="#8b93b8" fill-opacity="0.16" stroke="#8b93b8" stroke-opacity="0.7"/>
+  <text x="768" y="396" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#c7cde6" font-weight="600">⚙ a command template in config</text>
+</svg>
