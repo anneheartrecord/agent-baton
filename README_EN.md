@@ -271,7 +271,7 @@ All of these are handled inside baton, and worth knowing if you script agents yo
 python3 -m unittest discover -s tests -v
 ```
 
-38 tests replace the real services with a fake agent CLI. They cover the four-outcome classification, bare words and prompt echoes that must not look like outages, gateway tokens that must not leak, early stop on a banner, timeouts that clean up the whole process tree, parallel fan-out, the MCP handshake and calls, and the argument building of all five adapters. CI runs Python 3.9 and 3.13 on macOS and Ubuntu.
+39 tests replace the real services with a fake agent CLI. They cover the four-outcome classification, bare words and prompt echoes that must not look like outages, gateway tokens that must not leak, early stop on a banner, timeouts that clean up the whole process tree, parallel fan-out, the MCP handshake and calls, and the argument building of all five adapters. CI runs Python 3.9 and 3.13 on macOS and Ubuntu.
 
 ## License
 

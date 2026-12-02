@@ -126,6 +126,16 @@ class ChainTests(BatonCase):
         self.assertEqual(r.returncode, 0)
         self.assertIn("rate limit", r.stdout)
 
+    def test_agy_quota_hands_off(self):
+        self.stub("agy", stdout=json.dumps({"status": "ERROR", "response": "",
+                                            "error": "Individual quota reached. Resets in 1h14m30s."}),
+                  stderr='AGY_ERROR: {"short_error":"RESOURCE_EXHAUSTED (code 429): Individual quota reached."}',
+                  exit=3)
+        self.stub("claude", json_result="claude took over")
+        r = self.baton("run", "agy,claude", "task")
+        self.assertEqual(r.returncode, 0, r.stderr)
+        self.assertEqual(r.stdout.strip(), "claude took over")
+
     def test_connection_drop_hands_off(self):
         self.stub("claude", stderr="API Error: Connection closed mid-response", exit=1)
         self.stub("codex", last_message="ok")

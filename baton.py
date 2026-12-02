@@ -79,6 +79,8 @@ UNAVAILABLE_PATTERNS = [
     r"transport channel closed",
     r"low max file descriptors",
     r"eligibility check failed",           # agy: Google sign-in check could not reach the API
+    r"individual quota reached",           # agy: plan quota used up, "Resets in 1h14m"
+    r"resource_exhausted \(code 429\)",
 ]
 
 

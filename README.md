@@ -271,7 +271,7 @@ nightly = ["claude", "claude-gateway", "codex"]
 python3 -m unittest discover -s tests -v
 ```
 
-38 个测试用一个假的 Agent CLI 替代真实服务，覆盖四种结局的判定、正文裸词不误判、prompt 回显不误判、中转 token 不泄漏、横幅出现后提前终止、超时清理整棵进程树、并发 fanout、MCP 握手与调用，以及五家适配器的参数拼装。CI 在 macOS 和 Ubuntu 上分别跑 Python 3.9 与 3.13。
+39 个测试用一个假的 Agent CLI 替代真实服务，覆盖四种结局的判定、正文裸词不误判、prompt 回显不误判、中转 token 不泄漏、横幅出现后提前终止、超时清理整棵进程树、并发 fanout、MCP 握手与调用，以及五家适配器的参数拼装。CI 在 macOS 和 Ubuntu 上分别跑 Python 3.9 与 3.13。
 
 ## License
 
