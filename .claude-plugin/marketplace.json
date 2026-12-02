@@ -1,0 +1,21 @@
+{
+  "name": "agent-baton",
+  "owner": {
+    "name": "anneheartrecord"
+  },
+  "metadata": {
+    "description": "Let Claude Code hand work to other coding agents.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "baton",
+      "description": "Hand tasks from Claude Code to Codex, Antigravity (agy), Grok, Kimi or another Claude, with fallback chains, parallel fan-out and loud failures.",
+      "version": "0.1.0",
+      "author": {
+        "name": "anneheartrecord"
+      },
+      "source": "./"
+    }
+  ]
+}

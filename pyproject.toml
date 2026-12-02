@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-baton"
+version = "0.1.0"
+description = "Hand tasks from one coding agent to another (Claude Code, Codex, Antigravity, Grok, Kimi) with fallback chains, parallel fan-out and loud failures"
+readme = "README_EN.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.9"
+dependencies = []
+keywords = ["claude-code", "codex", "antigravity", "gemini", "agents", "delegation", "mcp"]
+
+[project.urls]
+Homepage = "https://github.com/anneheartrecord/agent-baton"
+
+[project.scripts]
+baton = "baton:main"
+
+[tool.setuptools]
+py-modules = ["baton"]

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="600" viewBox="0 0 1100 600" role="img" aria-label="baton fanout asks claude, codex and agy the same review question in parallel">
+  <defs>
+    <linearGradient id="win" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#151a2b"/>
+      <stop offset="1" stop-color="#0d1120"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1100" height="600" rx="14" fill="url(#win)" stroke="#2a3150"/>
+  <rect x="0" y="0" width="1100" height="40" rx="14" fill="#1c2238"/>
+  <rect x="0" y="26" width="1100" height="14" fill="#1c2238"/>
+  <circle cx="24" cy="20" r="6.5" fill="#ff5f57"/>
+  <circle cx="46" cy="20" r="6.5" fill="#febc2e"/>
+  <circle cx="68" cy="20" r="6.5" fill="#28c840"/>
+  <text x="550" y="25" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#8b93b8">baton fanout · real run, answers trimmed</text>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'PingFang SC', monospace" font-size="15" xml:space="preserve">
+    <text x="26" y="76"><tspan fill="#7fe0c3">$</tspan><tspan fill="#f5f7ff"> baton fanout claude,codex,agy "Review retry.py in this directory. Name its</tspan></text>
+    <text x="26" y="98" fill="#f5f7ff">  single worst bug in one sentence, then give the one-line fix. Under 50 words total."</text>
+
+    <text x="26" y="134"><tspan fill="#6f7899">baton ▸ </tspan><tspan fill="#f2b8a0">claude</tspan><tspan fill="#7fe0c3"> ✓ ok</tspan><tspan fill="#6f7899"> · 18.3s</tspan></text>
+    <text x="26" y="156"><tspan fill="#6f7899">baton ▸ </tspan><tspan fill="#7fe0c3">codex</tspan><tspan fill="#7fe0c3"> ✓ ok</tspan><tspan fill="#6f7899"> · 26.9s</tspan></text>
+    <text x="26" y="178"><tspan fill="#6f7899">baton ▸ </tspan><tspan fill="#a9c7ff">agy</tspan><tspan fill="#7fe0c3"> ✓ ok</tspan><tspan fill="#6f7899"> · 31.4s</tspan></text>
+
+    <text x="26" y="216" fill="#f2b8a0">━━ claude · ok · 18.3s ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━</text>
+    <text x="26" y="240" fill="#d4d8ea">Worst bug: if every attempt fails, fetch swallows the last exception and quietly</text>
+    <text x="26" y="262" fill="#d4d8ea">returns None. The caller then breaks somewhere else, far from the real cause.</text>
+    <text x="26" y="286"><tspan fill="#8b93b8">Fix, first line in the except block:  </tspan><tspan fill="#ffd28a">if i == retries - 1: raise</tspan></text>
+
+    <text x="26" y="326" fill="#7fe0c3">━━ codex · ok · 26.9s ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━</text>
+    <text x="26" y="350" fill="#d4d8ea">重试耗尽后，fetch 会吞掉最后的异常并静默返回 None，掩盖请求失败。</text>
+    <text x="26" y="374"><tspan fill="#8b93b8">在 except 内、休眠前加入：  </tspan><tspan fill="#ffd28a">if i == retries - 1: raise</tspan></text>
+
+    <text x="26" y="414" fill="#a9c7ff">━━ agy · ok · 31.4s ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━</text>
+    <text x="26" y="438" fill="#d4d8ea">fetch catches every Exception, sleeps after the final attempt, and silently returns</text>
+    <text x="26" y="460" fill="#d4d8ea">None instead of re-raising when all retries fail.</text>
+    <text x="26" y="484"><tspan fill="#8b93b8">Add before time.sleep(2 ** i):  </tspan><tspan fill="#ffd28a">if i == retries - 1: raise</tspan></text>
+
+    <text x="26" y="530"><tspan fill="#7fe0c3">$</tspan><tspan fill="#f5f7ff"> echo $?</tspan></text>
+    <text x="26" y="552" fill="#f5f7ff">0</text>
+  </g>
+  <text x="1076" y="580" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#4d5575">three models, one command, same verdict</text>
+</svg>

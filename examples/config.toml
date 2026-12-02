@@ -1,0 +1,43 @@
+# Copy to ~/.config/baton/config.toml (TOML needs Python 3.11+; on 3.9/3.10 write the
+# same structure as config.json). Every section is optional.
+
+[defaults]
+mode = "read"        # read | edit | yolo
+timeout = 1800       # seconds per attempt, 0 = no limit
+notify = false       # desktop alert on config errors and total outages
+# notify_cmd = ["terminal-notifier", "-title", "{title}", "-message", "{body}"]
+
+# Pin a model, effort or proxy per agent.
+[agents.agy]
+model = "gemini-4-hydrogen-high"   # agy's interactive default can be slow headless
+# env = { HTTPS_PROXY = "http://127.0.0.1:7890" }   # agy ignores the macOS system proxy
+
+[agents.codex]
+effort = "high"
+
+# A second Claude behind an Anthropic-compatible gateway, used as a fallback tier.
+# Only the variables referenced in `env` are read from env_file; the rest never reach a child.
+[agents.claude-gateway]
+use = "claude"
+optional = true                    # missing token -> skipped, not a config error
+model = "claude-sonnet-5-5"
+env_file = "~/.config/secrets/llm.env"
+env = { ANTHROPIC_BASE_URL = "${GATEWAY_URL}", ANTHROPIC_AUTH_TOKEN = "${GATEWAY_TOKEN}" }
+unset_env = ["ANTHROPIC_API_KEY"]
+
+# Any other CLI is a command template. Placeholders: {prompt} {prompt_file} {cwd} {model}
+# {effort} {mode}. An empty placeholder is dropped together with the flag in front of it.
+# The two below are examples and were not tested by baton; check the flags of your version.
+[agents.gemini]
+command = ["gemini", "-p", "{prompt}", "--model", "{model}"]
+mode_args = { yolo = ["--yolo"] }
+optional = true
+
+[agents.opencode]
+command = ["opencode", "run", "{prompt}"]
+optional = true
+
+# Named chains can be used anywhere an agent name is accepted.
+[chains]
+nightly = ["claude", "claude-gateway", "codex"]
+second = ["codex", "agy"]

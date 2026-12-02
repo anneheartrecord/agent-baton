@@ -1,0 +1,13 @@
+{
+  "name": "baton",
+  "version": "0.1.0",
+  "description": "Hand tasks from Claude Code to Codex, Antigravity (agy), Grok, Kimi or another Claude, with fallback chains, parallel fan-out and loud failures.",
+  "author": {
+    "name": "anneheartrecord",
+    "url": "https://github.com/anneheartrecord"
+  },
+  "homepage": "https://github.com/anneheartrecord/agent-baton",
+  "repository": "https://github.com/anneheartrecord/agent-baton",
+  "license": "MIT",
+  "keywords": ["delegation", "codex", "antigravity", "gemini", "grok", "kimi", "multi-agent", "fallback", "mcp"]
+}
